@@ -1,0 +1,7 @@
+{
+  "name": "AstraEsoterica: Portal de Astrología del Alma",
+  "description": "Plataforma integral de cálculo de carta natal, siete rayos y registros akáshicos basada en las enseñanzas de Alice Bailey.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
